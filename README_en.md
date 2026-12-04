@@ -16,6 +16,8 @@ I build and tinker with all kinds of things as a hobby: electronics, retro compu
 
 ## SHARP PC-E500 series
 
+<img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComE500 (PC-E500)">
+
 | Project | Description |
 |---|---|
 | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>Emulator | Runs the PC-E500 series on a PC with the original ROM. Emulates everything from the CPU (SC62015) to the LCD, keys and peripherals. GUI on Windows / Ubuntu, plus a command line and an MCP server for AI tools |
@@ -25,6 +27,8 @@ I build and tinker with all kinds of things as a hobby: electronics, retro compu
 | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | An SC62015 written from scratch in Verilog, running the original ROM on a Tang Nano 20K. OLED display, BEEP, and SAVE / LOAD to microSD (CE-140F compatible) work on the real board. Development has ended |
 
 ## SHARP PC-G850 series
+
+<img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComG850 (PC-G850V)">
 
 | Project | Description |
 |---|---|

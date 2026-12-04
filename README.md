@@ -16,6 +16,8 @@
 
 ## ポケコン PC-E500 シリーズ
 
+<img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComE500（PC-E500）">
+
 | プロジェクト | 内容 |
 |---|---|
 | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>エミュレータ | PC-E500 シリーズを実機の ROM のまま PC で動かします。CPU（SC62015）から液晶・キー・周辺機器まで再現。Windows / Ubuntu のウィンドウ版のほか、コマンドラインと AI 用の MCP にも対応 |
@@ -25,6 +27,8 @@
 | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | SC62015 を Verilog で一から作り、Tang Nano 20K の上で実機の ROM を動かしました。OLED 表示、BEEP、microSD への SAVE / LOAD（CE-140F 互換）まで実機で動作。開発は終了しています |
 
 ## ポケコン PC-G850 シリーズ
+
+<img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComG850（PC-G850V）">
 
 | プロジェクト | 内容 |
 |---|---|
