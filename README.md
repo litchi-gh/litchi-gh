@@ -16,26 +16,21 @@
 
 ## ポケコン PC-E500 シリーズ
 
-| | プロジェクト | 内容 |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/main-e500.png" width="320" alt="PokeComE500"> | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>エミュレータ | PC-E500 シリーズを実機の ROM のまま PC で動かします。CPU（SC62015）から液晶・キー・周辺機器まで再現。Windows / Ubuntu のウィンドウ版のほか、コマンドラインと AI 用の MCP にも対応 |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_tools/main/docs/images/manual/r_run.png" width="320" alt="PC-E500 開発ツール"> | **[PC-E500 開発ツール](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code 拡張・アセンブラ | VS Code で書いて、エミュレータで動かしてデバッグし、実機へ送るまで。クロスアセンブラ `e500asm`、逆アセンブラ、ハンドブックと解析資料つき |
+| プロジェクト | 内容 |
+|---|---|
+| **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>エミュレータ | PC-E500 シリーズを実機の ROM のまま PC で動かします。CPU（SC62015）から液晶・キー・周辺機器まで再現。Windows / Ubuntu のウィンドウ版のほか、コマンドラインと AI 用の MCP にも対応 |
+| **[PC-E500 開発ツール](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code 拡張・アセンブラ | VS Code で書いて、エミュレータで動かしてデバッグし、実機へ送るまで。クロスアセンブラ `e500asm`、逆アセンブラ、ハンドブックと解析資料つき |
 |  | **[PC-E500 ゲーム集](https://github.com/litchi-gh/pc-e500_games)**<br>機械語・BASIC | 後ろから見た道を走るレース「ポケレーサー」、ワイヤーフレームのトンネルを紙飛行機で飛ぶ「神飛行」ほか |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_beep_romdumper/main/docs/figures/overview.svg" width="320" alt="BEEP ROMDump"> | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM 吸い出し | 周辺機器なしで ROM を吸い出します。ブザーで鳴らした ROM をスマホで録音して、PC で ROM ファイルに戻します |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_fpga/main/docs/images/oled_main_menu.jpg" width="320" alt="PC-E500 on Tang Nano 20K"> | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | SC62015 を Verilog で一から作り、Tang Nano 20K の上で実機の ROM を動かしました。OLED 表示、BEEP、microSD への SAVE / LOAD（CE-140F 互換）まで実機で動作。開発は終了しています |
-
-<p>
-  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="400" alt="ポケレーサー">
-  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="400" alt="神飛行">
-</p>
+| **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM 吸い出し | 周辺機器なしで ROM を吸い出します。ブザーで鳴らした ROM をスマホで録音して、PC で ROM ファイルに戻します |
+| **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | SC62015 を Verilog で一から作り、Tang Nano 20K の上で実機の ROM を動かしました。OLED 表示、BEEP、microSD への SAVE / LOAD（CE-140F 互換）まで実機で動作。開発は終了しています |
 
 ## ポケコン PC-G850 シリーズ
 
-| | プロジェクト | 内容 |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_emulator_pockecom/main/app/manual/images/main-g850v.png" width="320" alt="PokeComG850"> | **[PokeComG850](https://github.com/litchi-gh/pc-g850_emulator_pockecom)**<br>エミュレータ | PC-G850 シリーズを実機の ROM のまま PC で動かします。CPU（Z80）から液晶・キー・11 ピン通信まで再現。PC-E200 系、PC-G813、PC-G815 の ROM も動きます。画面の作りは PokeComE500 とそろえています |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_tools/main/docs/images/quickstart/r_run.png" width="320" alt="PC-G850 開発ツール"> | **[PC-G850 開発ツール](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code 拡張・アセンブラ | ASM、BASIC、C をエミュレータで実行・デバッグ。Z80 のクロスアセンブラ `g850asm`、逆アセンブラ、11 ピンでの転送と ROM 吸い出しのアプリ、Z80 アセンブラ講座つき |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="ポケレーサー G850 版"> | **[PC-G850 ゲーム集](https://github.com/litchi-gh/pc-g850_games)** | ポケレーサーを PC-G850 / G850S / G850V / G850VS に移植しました |
+| プロジェクト | 内容 |
+|---|---|
+| **[PokeComG850](https://github.com/litchi-gh/pc-g850_emulator_pockecom)**<br>エミュレータ | PC-G850 シリーズを実機の ROM のまま PC で動かします。CPU（Z80）から液晶・キー・11 ピン通信まで再現。PC-E200 系、PC-G813、PC-G815 の ROM も動きます。画面の作りは PokeComE500 とそろえています |
+| **[PC-G850 開発ツール](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code 拡張・アセンブラ | ASM、BASIC、C をエミュレータで実行・デバッグ。Z80 のクロスアセンブラ `g850asm`、逆アセンブラ、11 ピンでの転送と ROM 吸い出しのアプリ、Z80 アセンブラ講座つき |
+| **[PC-G850 ゲーム集](https://github.com/litchi-gh/pc-g850_games)** | ポケレーサーを PC-G850 / G850S / G850V / G850VS に移植しました |
 
 ## 電子工作・ハードウェア
 
