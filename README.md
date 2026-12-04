@@ -34,7 +34,7 @@
 | | プロジェクト | 内容 |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_emulator_pockecom/main/app/manual/images/main-g850v.png" width="320" alt="PokeComG850"> | **[PokeComG850](https://github.com/litchi-gh/pc-g850_emulator_pockecom)**<br>エミュレータ | PC-G850 シリーズを実機の ROM のまま PC で動かします。CPU（Z80）から液晶・キー・11 ピン通信まで再現。PC-E200 系、PC-G813、PC-G815 の ROM も動きます。画面の作りは PokeComE500 とそろえています |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_tools/main/docs/images/overview.svg" width="320" alt="PC-G850 開発ツール"> | **[PC-G850 開発ツール](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code 拡張・アセンブラ | ASM、BASIC、C をエミュレータで実行・デバッグ。Z80 のクロスアセンブラ `g850asm`、逆アセンブラ、11 ピンでの転送と ROM 吸い出しのアプリ、Z80 アセンブラ講座つき |
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_tools/main/docs/images/quickstart/r_run.png" width="320" alt="PC-G850 開発ツール"> | **[PC-G850 開発ツール](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code 拡張・アセンブラ | ASM、BASIC、C をエミュレータで実行・デバッグ。Z80 のクロスアセンブラ `g850asm`、逆アセンブラ、11 ピンでの転送と ROM 吸い出しのアプリ、Z80 アセンブラ講座つき |
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="ポケレーサー G850 版"> | **[PC-G850 ゲーム集](https://github.com/litchi-gh/pc-g850_games)** | ポケレーサーを PC-G850 / G850S / G850V / G850VS に移植しました |
 
 ## 電子工作・ハードウェア
