@@ -20,7 +20,7 @@
 |---|---|
 | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>エミュレータ | PC-E500 シリーズを実機の ROM のまま PC で動かします。CPU（SC62015）から液晶・キー・周辺機器まで再現。Windows / Ubuntu のウィンドウ版のほか、コマンドラインと AI 用の MCP にも対応 |
 | **[PC-E500 開発ツール](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code 拡張・アセンブラ | VS Code で書いて、エミュレータで動かしてデバッグし、実機へ送るまで。クロスアセンブラ `e500asm`、逆アセンブラ、ハンドブックと解析資料つき |
-|  | **[PC-E500 ゲーム集](https://github.com/litchi-gh/pc-e500_games)**<br>機械語・BASIC | 後ろから見た道を走るレース「ポケレーサー」、ワイヤーフレームのトンネルを紙飛行機で飛ぶ「神飛行」ほか |
+| **[PC-E500 ゲーム集](https://github.com/litchi-gh/pc-e500_games)**<br>機械語・BASIC | 後ろから見た道を走るレース「ポケレーサー」、ワイヤーフレームのトンネルを紙飛行機で飛ぶ「神飛行」ほか |
 | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM 吸い出し | 周辺機器なしで ROM を吸い出します。ブザーで鳴らした ROM をスマホで録音して、PC で ROM ファイルに戻します |
 | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | SC62015 を Verilog で一から作り、Tang Nano 20K の上で実機の ROM を動かしました。OLED 表示、BEEP、microSD への SAVE / LOAD（CE-140F 互換）まで実機で動作。開発は終了しています |
 

@@ -20,7 +20,7 @@ I build and tinker with all kinds of things as a hobby: electronics, retro compu
 |---|---|
 | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>Emulator | Runs the PC-E500 series on a PC with the original ROM. Emulates everything from the CPU (SC62015) to the LCD, keys and peripherals. GUI on Windows / Ubuntu, plus a command line and an MCP server for AI tools |
 | **[PC-E500 DevTools](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code extension, assembler | Write code in VS Code, run and debug it in the emulator, then send it to the real machine. Includes the `e500asm` cross assembler, a disassembler, a handbook and hardware/ROM analysis docs (in Japanese) |
-|  | **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
+| **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
 | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM dumper | Dumps the ROM with no peripherals: the pocket computer plays its ROM through the buzzer, you record it with a smartphone, and the PC app turns the recording back into a ROM file |
 | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | An SC62015 written from scratch in Verilog, running the original ROM on a Tang Nano 20K. OLED display, BEEP, and SAVE / LOAD to microSD (CE-140F compatible) work on the real board. Development has ended |
 
