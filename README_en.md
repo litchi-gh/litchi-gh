@@ -1,0 +1,46 @@
+# Hi, I'm litchi 🔧
+
+[日本語](https://github.com/litchi-gh)
+
+I build and tinker with all kinds of things as a hobby: electronics, retro computers, and above all **pocket computers**. My all-time favorite is the SHARP **PC-E500**.
+
+- 🧮 **Pocket computers**: an emulator, an assembler, a VS Code extension, games and a ROM dumper — a full toolkit for the PC-E500. Lately I've been branching out to the PC-G850 series too
+- 🔌 **Electronics**: designing boards around the ESP32 and Raspberry Pi Pico, and making old hardware usable on today's PCs
+- 🤖 **Building with AI**: with AI as my partner, I'm finally turning the ideas I've been sitting on for years into real things
+- 🎬 **Videos**: I post walkthroughs of what I build and gameplay videos on YouTube
+- 🛠️ **Not done until it's used**: I fix my tools by writing real games with them, and check the emulator against real hardware
+
+📮 X: [@litchi_dev](https://x.com/litchi_dev)　🎬 YouTube: [ライチ開発部](https://www.youtube.com/@%E3%83%A9%E3%82%A4%E3%83%81%E9%96%8B%E7%99%BA%E9%83%A8) (both mostly in Japanese)
+
+---
+
+## SHARP PC-E500 series
+
+| | Project | Description |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/main-e500.png" width="320" alt="PokeComE500"> | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>Emulator | Runs the PC-E500 series on a PC with the original ROM. Emulates everything from the CPU (SC62015) to the LCD, keys and peripherals. GUI on Windows / Ubuntu, plus a command line and an MCP server for AI tools |
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_tools/main/docs/images/manual/r_run.png" width="320" alt="PC-E500 DevTools"> | **[PC-E500 DevTools](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code extension, assembler | Write code in VS Code, run and debug it in the emulator, then send it to the real machine. Includes the `e500asm` cross assembler, a disassembler, a handbook and hardware/ROM analysis docs (in Japanese) |
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="PokeRacer"><br><img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="320" alt="KAMIHIKOU"> | **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_beep_romdumper/main/docs/figures/overview.svg" width="320" alt="BEEP ROMDump"> | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM dumper | Dumps the ROM with no peripherals: the pocket computer plays its ROM through the buzzer, you record it with a smartphone, and the PC app turns the recording back into a ROM file |
+
+## SHARP PC-G850 series
+
+| | Project | Description |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/litchi-gh/pc-g850_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="PokeRacer for PC-G850"> | **[PC-G850 Games](https://github.com/litchi-gh/pc-g850_games)** | PokeRacer, ported to the PC-G850 / G850S / G850V / G850VS |
+
+An emulator and dev tools for the PC-G850 series, matching what the PC-E500 versions can do, are in the works.
+
+## Electronics and hardware
+
+| Project | Description |
+|---|---|
+| **[SR510 Label](https://github.com/litchi-gh/SR510Label)** | An unofficial label app that drives the KING JIM TEPRA PRO SR510 from Windows 11 over WinUSB. The official driver only supports 32-bit Windows |
+| **[Dreamcast keyboard to USB](https://github.com/litchi-gh/pico_dc_keybord_convert)** | Firmware for a Raspberry Pi Pico / RP2040-Zero that turns the Dreamcast HKT-4000 keyboard into a USB keyboard for PCs |
+| **[OpenWrt for Archer C3150 V2](https://github.com/litchi-gh/openwrt-tplink-archer-c3150-v2)** | An experimental OpenWrt port to the TP-Link Archer C3150 V2, with a staged, recovery-first installer |
+
+I'm also building a "next-generation pocket computer" board that runs the PC-E500 on an ESP32-S3. The source will be published later.
+
+---
+
+<sub>These are personal projects, not affiliated with SHARP, KING JIM or any other company.</sub>
