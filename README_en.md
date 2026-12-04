@@ -20,8 +20,13 @@ I build and tinker with all kinds of things as a hobby: electronics, retro compu
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/main-e500.png" width="320" alt="PokeComE500"> | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>Emulator | Runs the PC-E500 series on a PC with the original ROM. Emulates everything from the CPU (SC62015) to the LCD, keys and peripherals. GUI on Windows / Ubuntu, plus a command line and an MCP server for AI tools |
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_tools/main/docs/images/manual/r_run.png" width="320" alt="PC-E500 DevTools"> | **[PC-E500 DevTools](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code extension, assembler | Write code in VS Code, run and debug it in the emulator, then send it to the real machine. Includes the `e500asm` cross assembler, a disassembler, a handbook and hardware/ROM analysis docs (in Japanese) |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="PokeRacer"><br><img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="320" alt="KAMIHIKOU"> | **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
+|  | **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_beep_romdumper/main/docs/figures/overview.svg" width="320" alt="BEEP ROMDump"> | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM dumper | Dumps the ROM with no peripherals: the pocket computer plays its ROM through the buzzer, you record it with a smartphone, and the PC app turns the recording back into a ROM file |
+
+<p>
+  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="400" alt="PokeRacer">
+  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="400" alt="KAMIHIKOU">
+</p>
 
 ## SHARP PC-G850 series
 

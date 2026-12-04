@@ -20,8 +20,13 @@
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/main-e500.png" width="320" alt="PokeComE500"> | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>エミュレータ | PC-E500 シリーズを実機の ROM のまま PC で動かします。CPU（SC62015）から液晶・キー・周辺機器まで再現。Windows / Ubuntu のウィンドウ版のほか、コマンドラインと AI 用の MCP にも対応 |
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_tools/main/docs/images/manual/r_run.png" width="320" alt="PC-E500 開発ツール"> | **[PC-E500 開発ツール](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code 拡張・アセンブラ | VS Code で書いて、エミュレータで動かしてデバッグし、実機へ送るまで。クロスアセンブラ `e500asm`、逆アセンブラ、ハンドブックと解析資料つき |
-| <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="320" alt="ポケレーサー"><br><img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="320" alt="神飛行"> | **[PC-E500 ゲーム集](https://github.com/litchi-gh/pc-e500_games)**<br>機械語・BASIC | 後ろから見た道を走るレース「ポケレーサー」、ワイヤーフレームのトンネルを紙飛行機で飛ぶ「神飛行」ほか |
+|  | **[PC-E500 ゲーム集](https://github.com/litchi-gh/pc-e500_games)**<br>機械語・BASIC | 後ろから見た道を走るレース「ポケレーサー」、ワイヤーフレームのトンネルを紙飛行機で飛ぶ「神飛行」ほか |
 | <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_beep_romdumper/main/docs/figures/overview.svg" width="320" alt="BEEP ROMDump"> | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM 吸い出し | 周辺機器なしで ROM を吸い出します。ブザーで鳴らした ROM をスマホで録音して、PC で ROM ファイルに戻します |
+
+<p>
+  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/screens/seaside.png" width="400" alt="ポケレーサー">
+  <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/KamiHikou/screens/flight.png" width="400" alt="神飛行">
+</p>
 
 ## ポケコン PC-G850 シリーズ
 
