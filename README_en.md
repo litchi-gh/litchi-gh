@@ -2,7 +2,7 @@
 
 [日本語](https://github.com/litchi-gh)
 
-I build and tinker with all kinds of things as a hobby: electronics, retro computers, and above all **pocket computers**. My all-time favorite is the SHARP **PC-E500**.
+I build and tinker with all kinds of things as a hobby: electronics, retro computers, and above all **pocket computers**. My all-time favorite is the SHARP **PC-E500**. The avatar is my dog 🐶
 
 - 🧮 **Pocket computers**: an emulator, an assembler, a VS Code extension, games and a ROM dumper — a full toolkit for the PC-E500. Lately I've been branching out to the PC-G850 series too
 - 🔌 **Electronics**: designing boards around the ESP32 and Raspberry Pi Pico, and making old hardware usable on today's PCs
