@@ -14,23 +14,6 @@ I build and tinker with all kinds of things as a hobby: electronics, retro compu
 
 ---
 
-## 🌐 Try it in your browser
-
-Nothing to install. **PokeComE500Web** runs without a ROM, on PCs and phones.
-
-### ▶ [Open the PC-E500](https://e500web.github.io/)　🏁 [Play PokeRacer](https://e500web.github.io/?bin=https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/POKERACE.BIN&view=game)
-
-<a href="https://e500web.github.io/"><img src="https://raw.githubusercontent.com/e500web/e500web.github.io/main/images/main.png" width="480" alt="PokeComE500Web running a racing game"></a>
-
-| Web app | Description | Browser |
-|---|---|---|
-| **[PokeComE500Web](https://e500web.github.io/)**<br>PC-E500 emulator ([source](https://github.com/e500web/e500web.github.io)) | Runs BASIC and machine code. Share programs as a URL or QR code, record video, play with a gamepad. You can also use your own ROM | PC, phone |
-| **[BeepDump Web](https://e500web.github.io/romdump/)**<br>PC-E500 ROM dumper ([source](https://github.com/e500web/romdump)) | Drop in a recording of the ROM played through the buzzer and get a ROM file back. Experimental | Chrome on a PC |
-| **[G850 Transfer Web](https://g850web.github.io/transfer/)**<br>PC-G850 file transfer ([source](https://github.com/g850web/transfer)) | Sends and receives BASIC, machine code and source files over 11-pin USB serial. The web version has not been tested on real hardware yet | Chrome / Edge on a PC |
-| **[G850 RomDump Web](https://g850web.github.io/romdump/)**<br>PC-G850 ROM dumper ([source](https://github.com/g850web/romdump)) | Dumps the ROM over 11-pin USB serial. The web version has not been tested on real hardware yet | Chrome / Edge on a PC |
-
-Your ROMs, recordings and dumps are never uploaded anywhere.
-
 ## SHARP PC-E500 series
 
 <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComE500 (PC-E500)">
@@ -38,9 +21,11 @@ Your ROMs, recordings and dumps are never uploaded anywhere.
 | Project | Description |
 |---|---|
 | **[PokeComE500](https://github.com/litchi-gh/pc-e500_emulator_pockecom)**<br>Emulator | Runs the PC-E500 series on a PC with the original ROM. Emulates everything from the CPU (SC62015) to the LCD, keys and peripherals. GUI on Windows / Ubuntu, plus a command line and an MCP server for AI tools |
+| **[PokeComE500Web](https://e500web.github.io/)**<br>Web emulator ([source](https://github.com/e500web/e500web.github.io)) | Just open it in a browser, on a PC or phone. Runs BASIC and machine code without a ROM, or use your own ROM. Share programs as a URL or QR code, record video, play with a gamepad |
 | **[PC-E500 DevTools](https://github.com/litchi-gh/pc-e500_tools)**<br>VS Code extension, assembler | Write code in VS Code, run and debug it in the emulator, then send it to the real machine. Includes the `e500asm` cross assembler, a disassembler, a handbook and hardware/ROM analysis docs (in Japanese) |
 | **[PC-E500 Games](https://github.com/litchi-gh/pc-e500_games)**<br>Machine code, BASIC | "PokeRacer", a behind-the-car racing game, "KAMIHIKOU", a paper-plane flight through a wireframe tunnel, and more |
 | **[BEEP ROMDump](https://github.com/litchi-gh/pc-e500_beep_romdumper)**<br>ROM dumper | Dumps the ROM with no peripherals: the pocket computer plays its ROM through the buzzer, you record it with a smartphone, and the PC app turns the recording back into a ROM file |
+| **[BeepDump Web](https://e500web.github.io/romdump/)**<br>Web ROM dumper ([source](https://github.com/e500web/romdump)) | Turns a BEEP ROMDump recording back into a ROM file with nothing to install. Recordings and ROMs are never uploaded. Experimental, for Chrome on a PC |
 | **[PC-E500 on Tang Nano 20K](https://github.com/litchi-gh/pc-e500_fpga)**<br>FPGA | An SC62015 written from scratch in Verilog, running the original ROM on a Tang Nano 20K. OLED display, BEEP, and SAVE / LOAD to microSD (CE-140F compatible) work on the real board. Development has ended |
 
 ## SHARP PC-G850 series
@@ -51,6 +36,8 @@ Your ROMs, recordings and dumps are never uploaded anywhere.
 |---|---|
 | **[PokeComG850](https://github.com/litchi-gh/pc-g850_emulator_pockecom)**<br>Emulator | Runs the PC-G850 series on a PC with the original ROM. Emulates everything from the CPU (Z80) to the LCD, keys and the 11-pin interface. ROMs of the PC-E200 family, PC-G813 and PC-G815 run too. Its window matches PokeComE500 |
 | **[PC-G850 DevTools](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code extension, assembler | Run and debug ASM, BASIC and C in the emulator. Includes the `g850asm` Z80 cross assembler, a disassembler, apps for 11-pin transfer and ROM dumping, and a Z80 assembly course (in Japanese) |
+| **[G850 Transfer Web](https://g850web.github.io/transfer/)**<br>Web file transfer ([source](https://github.com/g850web/transfer)) | Sends and receives BASIC, machine code and source files over 11-pin USB serial. For Chrome / Edge on a PC. The web version has not been tested on real hardware yet |
+| **[G850 RomDump Web](https://g850web.github.io/romdump/)**<br>Web ROM dumper ([source](https://github.com/g850web/romdump)) | Dumps the ROM over 11-pin USB serial. ROMs are never uploaded. For Chrome / Edge on a PC. The web version has not been tested on real hardware yet |
 | **[PC-G850 Games](https://github.com/litchi-gh/pc-g850_games)** | PokeRacer, ported to the PC-G850 / G850S / G850V / G850VS |
 
 ## Electronics and hardware
