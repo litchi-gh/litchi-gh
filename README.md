@@ -14,6 +14,23 @@
 
 ---
 
+## 🌐 ブラウザですぐ試せます（Web 版）
+
+インストールはいりません。**PokeComE500Web** は、ROM がなくても、PC でもスマホでも動きます。
+
+### ▶ [PC-E500 を開く](https://e500web.github.io/)　🏁 [ポケレーサーで遊ぶ](https://e500web.github.io/?bin=https://raw.githubusercontent.com/litchi-gh/pc-e500_games/main/Assembler/PokeRacer/POKERACE.BIN&view=game)
+
+<a href="https://e500web.github.io/"><img src="https://raw.githubusercontent.com/e500web/e500web.github.io/main/images/main.png" width="480" alt="レースゲームを動かしている PokeComE500Web"></a>
+
+| Web アプリ | 内容 | 使えるブラウザ |
+|---|---|---|
+| **[PokeComE500Web](https://e500web.github.io/)**<br>PC-E500 エミュレータ（[ソース](https://github.com/e500web/e500web.github.io)） | BASIC も機械語も動きます。プログラムを URL や QR コードで共有でき、録画やゲームパッドにも対応。手持ちの ROM も使えます | PC・スマホ |
+| **[BeepDump Web](https://e500web.github.io/romdump/)**<br>PC-E500 の ROM 吸い出し（[ソース](https://github.com/e500web/romdump)） | ブザーで鳴らした ROM の録音をドロップすると、ROM ファイルに戻します。実験版です | PC の Chrome |
+| **[G850 Transfer Web](https://g850web.github.io/transfer/)**<br>PC-G850 とのデータ転送（[ソース](https://github.com/g850web/transfer)） | BASIC、機械語、ソースを 11 ピンの USB シリアルで送り受けします。Web 版は実機では未確認です | PC の Chrome / Edge |
+| **[G850 RomDump Web](https://g850web.github.io/romdump/)**<br>PC-G850 の ROM 吸い出し（[ソース](https://github.com/g850web/romdump)） | 11 ピンの USB シリアルで ROM を吸い出します。Web 版は実機では未確認です | PC の Chrome / Edge |
+
+選んだ ROM や録音、吸い出した ROM は、どこにも送りません。
+
 ## ポケコン PC-E500 シリーズ
 
 <img src="https://raw.githubusercontent.com/litchi-gh/pc-e500_emulator_pockecom/main/app/manual/images/window-body.png" width="480" alt="PokeComE500（PC-E500）">
