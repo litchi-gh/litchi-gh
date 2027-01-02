@@ -35,6 +35,7 @@
 | プロジェクト | 内容 |
 |---|---|
 | **[PokeComG850](https://github.com/litchi-gh/pc-g850_emulator_pockecom)**<br>エミュレータ | PC-G850 シリーズを実機の ROM のまま PC で動かします。CPU（Z80）から液晶・キー・11 ピン通信まで再現。PC-E200 系、PC-G813、PC-G815 の ROM も動きます。画面の作りは PokeComE500 とそろえています |
+| **[PokeComG850Web](https://g850web.github.io/)**<br>Web 版エミュレータ（[ソース](https://github.com/g850web/g850web.github.io)） | ブラウザで開くだけで、PC でもスマホでも動きます。ROM がなくても BASIC や機械語が動き、PC-G850 系、PC-E200 系、PC-G813、PC-G815 の手持ちの ROM も使えます。プログラムを URL や QR コードで共有でき、録画やゲームパッドにも対応 |
 | **[PC-G850 開発ツール](https://github.com/litchi-gh/pc-g850_tools)**<br>VS Code 拡張・アセンブラ | ASM、BASIC、C をエミュレータで実行・デバッグ。Z80 のクロスアセンブラ `g850asm`、逆アセンブラ、11 ピンでの転送と ROM 吸い出しのアプリ、Z80 アセンブラ講座つき |
 | **[G850 Transfer Web](https://g850web.github.io/transfer/)**<br>Web 版データ転送（[ソース](https://github.com/g850web/transfer)） | BASIC、機械語、ソースを 11 ピンの USB シリアルで送り受けします。PC の Chrome / Edge 用。Web 版は実機では未確認です |
 | **[G850 RomDump Web](https://g850web.github.io/romdump/)**<br>Web 版 ROM 吸い出し（[ソース](https://github.com/g850web/romdump)） | 11 ピンの USB シリアルで ROM を吸い出します。ROM は外に送りません。PC の Chrome / Edge 用。Web 版は実機では未確認です |
